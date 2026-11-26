@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>: <link rel="stylesheet" href="style.css">
+<head>
 <meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Afeefa Ashraf | Profile</title>
 <meta name="description" content="Profile of Afeefa Ashraf, BS English student and intern">
@@ -23,7 +24,7 @@
   <main>
     <section>
       <h2>Profile summary</h2>
-      <p>BS English undergraduate at NUML, Islamabad, with hands-on experience in digital lexicography and Urdu keyboarding. I am building Python and web development skills at AIOU's CELTS Lab, with a keen interest in computational linguistics.</p>
+      <p>BS English undergraduate at NUML, Islamabad, with hands-on experience in digital lexicography and Urdu keyboarding. I am building Python and NLP skills at AIOU's CELTS Lab, with a strong interest in computational linguistics.</p>
     </section>
 
     <section>
@@ -35,7 +36,7 @@
     <section>
       <h2>Technical and professional skills</h2>
       <ul class="skills">
-        <li>Python (basic)</li><li>HTML (basic)</li><li>Natural language processing (basic)</li><li>Text preprocessing with NLTK and spaCy</li><li>Digital marketing and SEO</li><li>MS Word</li><li>MS Excel</li><li>MS PowerPoint</li><li>Urdu digital keyboarding</li><li>UDB search engine</li><li>Research and discourse analysis</li>
+        <li>Python (basic)</li><li>HTML (basic)</li><li>Web development (basic)</li><li>Digital marketing and SEO</li><li>MS Word</li><li>MS Excel</li><li>MS PowerPoint</li><li>Urdu digital keyboarding</li><li>UDB search engine</li><li>Research and discourse analysis</li>
       </ul>
     </section>
 
@@ -59,14 +60,16 @@
 
     <section>
       <h2>Certifications and achievements</h2>
-      <div class="item"><h3>Digital Marketing and SEO</h3><p>NAVTTC</p></div>
-      <div class="item"><h3>Communication and Soft Skills; Creative Writing</h3><p>Virtual University</p></div>
-      <div class="item"><h3>SEEDS Program Scholarship</h3><p>Korean Society and Culture, 2025</p></div>
+      <div class="item"><h3>Digital Marketing &amp; Search Engine Optimization (SEO)</h3><p>NAVTTC PMYSDP Batch III (Techbloom-NPF), 2026, Grade A+</p></div>
+      <div class="item"><h3>Creative Writing and Freelancing</h3><p>DigiSkills Training Program (Virtual University / Ignite), 2024</p></div>
+      <div class="item"><h3>Communication and Soft Skills</h3><p>Virtual University</p></div>
+      <div class="item"><h3>Understanding Korean Society (Beginner)</h3><p>Seed Program for Korean Studies, NUML, 22.5 hrs, 2025</p></div>
+      <div class="item"><h3>Seed Program Scholarship</h3><p>Understanding Korean Society (Beginner), December 2025</p></div>
     </section>
 
     <section>
       <h2>Interests</h2>
-      <p>Computational linguistics, sociolinguistics, digital humanities, the world of literature, and the world of sports, where sweat, effort and hard work shape every result.</p>
+      <p>Computational linguistics, digital humanities, the world of literature, and the world of sports, where sweat, effort and hard work shape every result.</p>
     </section>
 
     <section>
@@ -82,7 +85,7 @@
 (function(){
   var root=document.documentElement, btn=document.getElementById('theme');
   try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s);}catch(e){}
-  btn.addEventListener('click',function(){
+  if(btn)btn.addEventListener('click',function(){
     var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme:dark)').matches);
     var next=dark?'light':'dark';
     root.setAttribute('data-theme',next);
